@@ -28,7 +28,7 @@ Traditional idol sculpture in India is an ephemeral sacred art—created for fes
    - High-resolution archival image lightbox with zoom, pan, and full curatorial metadata.
 2. **Peoples Page**:
    - Honoring the makers, keepers, and researchers behind the project.
-   - Profile of Founder & Art Historian **Sharad Chaurasia** (MVA, University of Hyderabad; BVA, University of Lucknow).
+   - Profile of Contributor & Art Historian **Sharad Chaurasia** (MVA, University of Hyderabad; BVA, University of Lucknow).
    - Public contribution guidelines and ethical consent protocols.
 3. **Bilingual Language Engine**:
    - Seamless switching between **English (EN)** and **Hindi (HI)**.
@@ -39,6 +39,6 @@ Traditional idol sculpture in India is an ephemeral sacred art—created for fes
 
 
 ## 📜 Curatorial Provenance & Consent
-- **Researcher & Founder**: Sharad Chaurasia ([scr.005@yahoo.com](mailto:scr.005@yahoo.com))
+- **Researcher & Contributor**: Sharad Chaurasia ([scr.005@yahoo.com](mailto:scr.005@yahoo.com))
 - **Photographic Records**: Shared with the consent of Master Sculptor Ramesh Singh Kalakar and family.
 - **License**: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
